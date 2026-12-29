@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Chaska, MN 55318-0151</p>
+    <p>Bentonville, AR 72713</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -20,7 +20,7 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 ---
 
-Kyle Mogan is a Senior Software Engineer with 10+ years of experience building and modernizing large-scale healthcare platforms at a Fortune 5 enterprise. Specialized in high-throughput backend systems, cloud modernization, and data-intensive processing, delivering measurable gains in performance, reliability, and cost efficiency.
+Kyle Mogan is a Senior Software Engineer and Technical Lead with 10+ years of experience building and modernizing large-scale healthcare platforms at a Fortune 5 enterprise. Specialized in high-throughput backend systems, cloud modernization, and data-intensive processing, delivering measurable gains in performance, reliability, and cost efficiency.
 
 - Designed systems processing **1.2M+ members in minutes** and hundreds of thousands of records in seconds
 - Led modernization initiatives resulting in **$3M+ annual cost savings**
